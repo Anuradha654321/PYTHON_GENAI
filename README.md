@@ -1,5 +1,6 @@
 # AI-Assisted Python Code Quality & Documentation Analyzer
-  LINK:   https://aiassistedpythoncodegenerator-tigz4weiwv8nsb4v2b4cuz.streamlit.app/      ||  https://bit.ly/ai-assisted-python
+  LINKS:   https://aiassistedpythoncodegenerator-tigz4weiwv8nsb4v2b4cuz.streamlit.app/     
+          https://bit.ly/ai-assisted-python
 
 ## 1. Project Overview
 
